@@ -5,9 +5,13 @@
 # Linux/UNIX
 ## Debian/Ubuntu/Mint
 `sudo apt install python3.8` 
+
 `_your_sudo_password_` 
+
 `y`
+
 `sudo apt-get install python3.8-venv`
+
 `y`
 
 `python3 -m pip install --upgrade pip`
