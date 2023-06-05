@@ -4,13 +4,13 @@
 
 # Linux/UNIX
 ## Debian/Ubuntu/Mint
-`sudo apt install python3.8` 
+`sudo apt install python3.8 
 
-`_your_sudo_password_` 
+_your_sudo_password_ 
 
-`y`
+y
 
-`sudo apt-get install python3.8-venv`
+sudo apt-get install python3.8-venv`
 
 `y`
 
