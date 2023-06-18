@@ -7,6 +7,7 @@
 `sudo apt install python3.8 `  
 `_your_sudo_password_ `  
 `sudo apt-get install python3.8-venv`  
+`python -m pip install Django`          
 `python3 -m pip install --upgrade pip`  
 `python3 -m pip install pillow`  
 `sudo python3 -m venv .venv`  
