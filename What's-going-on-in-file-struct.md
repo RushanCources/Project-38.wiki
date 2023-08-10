@@ -4,12 +4,19 @@
 >  **Project-38**
 >>   -portal
 >>>    -announcements
+
 >>>    -liceum38
+
 >>>    -management
+ 
 >>>    -media
+ 
 >>>    -projects
+ 
 >>>    -static
+ 
 >>>    -subjects
+ 
 >>>    -templates
 
 Это корень дерева проекта
