@@ -4,7 +4,7 @@
 
 # Linux/UNIX
 ## Debian/Ubuntu/Mint
-`sudo apt install python3.8 `  
+`sudo apt install python3.10 `  
 `_your_sudo_password_ `  
 `sudo apt-get install python3.8-venv`  
 `python -m pip install Django`          
