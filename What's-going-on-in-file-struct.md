@@ -1,23 +1,16 @@
 Прежде чем читать это вам стоит ознакомится со структурой Django.  
 Предполагаю вы уже сделали это на [Метаинит](https://metanit.com/python/django/1.1.php)
-
->  **Project-38**
->>   -portal
->>>    -announcements
-
->>>    -liceum38
-
->>>    -management
  
->>>    -media
- 
->>>    -projects
- 
->>>    -static
- 
->>>    -subjects
- 
->>>    -templates
+>  **Project-38**   
+>>   -portal  
+>>>    -announcements  
+>>>    -liceum38   
+>>>    -management  
+>>>    -media   
+>>>    -projects   
+>>>    -static   
+>>>    -subjects   
+>>>    -templates   
 
 Это корень дерева проекта  
 
