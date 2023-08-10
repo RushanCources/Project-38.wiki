@@ -1,15 +1,15 @@
 Прежде чем читать это вам стоит ознакомится со структурой Django
 Предполагаю вы уже сделали это на [Метаинит](https://metanit.com/python/django/1.1.php)
-# Project-38
-##  -portal
-###   -announcements
-###   -liceum38
-###   -management
-###   -media
-###   -projects
-###   -static
-###   -subjects
-###   -templates
+ **Project-38**
+  -portal
+   -announcements
+   -liceum38
+   -management
+   -media
+   -projects
+   -static
+   -subjects
+   -templates
 Это корень дерева проекта
 Все папки внутри **portal** является приложением в Django, а _liceum38_ основа.  _Почти_ все папки т.к. static и templates хранят статические файлы и шаблоны соответственно, это сделано для удобства разработки и беспрепятственной работы даже без static collector'a Django
 Внутри каждого приложения лежит __init__ файл, а также admin, urls, models, forms, views и другие полезные файлы
